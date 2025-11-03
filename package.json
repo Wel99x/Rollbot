@@ -1,0 +1,14 @@
+{
+  "name": "discord-roll-bot",
+  "version": "1.0.0",
+  "description": "Bot para tirada diaria",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "axios": "^1.6.5",
+    "express": "^4.18.2" 
+  }
+}
